@@ -75,13 +75,13 @@ Short description of your website. JW Showcase will automatically update the `<m
 
 Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
 
-**footerText** (optional)
-
-Text that will be placed in the footer of the site.
-
 **playlists**
 
 Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+
+**footerText** (optional)
+
+Text that will be placed in the footer of the site.
 
 **featuredPlaylist** (optional)
 
@@ -93,8 +93,8 @@ Override the theme's background color without needing to change CSS (e.g. #ff000
 
 **JWAdSchedule** (optional)
 
-Not currently implemented
+Not currently implemented.
 
 **JWSearchFeed** (optional)
 
-Not currently implemented
+Not currently implemented.
