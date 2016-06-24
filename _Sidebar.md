@@ -7,3 +7,5 @@
   * [[Nginx|deploying-jw-showcase#nginx]]
   * [[Amazon S3|deploying-jw-showcase#amazon-s3]]
 * [[Search Engines and Social Sharing]]
+* [[Building from the Source Code]]
+* [[Contributing to the Project]]
