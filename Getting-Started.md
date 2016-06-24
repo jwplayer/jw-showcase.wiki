@@ -43,7 +43,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `description`
 
-   A short description of your website.
+   A short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
 
  - `playlists`
 
@@ -69,7 +69,7 @@ Title of your website. JW Showcase will automatically update the `<title>` tag o
 
 **description**
 
-Short description of your website. JW Showcase will automatically update the `<meta description>` tag in your site to this value, which can help to improve your site's search engine performance.
+Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
 
 **bannerImage**
 
