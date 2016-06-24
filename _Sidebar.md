@@ -1,4 +1,4 @@
-**wiki**
+**JW Showcase Wiki**
 
 * [[Getting Started]]
   * [[Configuration parameters|getting-started#configuration-parameters]]
