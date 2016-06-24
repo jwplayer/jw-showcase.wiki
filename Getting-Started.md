@@ -51,7 +51,7 @@ For more about the parameters, see **Configuration Parameters** below.
 
 ## Configuration Parameters
 
-These are all the configuration parameters for the JW Showcase application's config.json file. This file can be found in the webroot of the application.
+These are all the configuration parameters for the JW Showcase application's `config.json` file. This file can be found in the webroot of the application.
 
 **player**
 
@@ -67,15 +67,15 @@ Title of your website. JW Showcase will automatically update the `<title>` tag o
 
 **description**
 
-Short description of your website. JW Showcase will automatically update the meta description to this value after the config is loaded.
+Short description of your website. JW Showcase will automatically update the `<meta description>` tag in your site to this value, which can help to improve your site's search engine performance.
 
 **bannerImage**
 
-Location of an external JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
+Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
 
 **footerText**
 
-Text that will be placed in the footer.
+Text that will be placed in the footer of the site.
 
 **backgroundColor**
 
