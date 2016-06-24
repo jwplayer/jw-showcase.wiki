@@ -1,8 +1,6 @@
-# Build from Source Code
-
 Building from source is not required to create a JW Showcase site and should only be done by advanced users. Most users should download the latest [precompiled release](https://github.com/jwplayer/jw-showcase/releases).
 
-## Install Required Tools
+# Install Required Tools
 
 Make sure you have [Node, NPM](https://nodejs.org) and [Compass](http://compass-style.org/) installed on your machine, then install Grunt and Bower globally using NPM.
 
@@ -18,7 +16,7 @@ $ cd /path/to/source/
 $ npm install
 ```
 
-## Testing Locally
+# Testing Locally
 
 You can test your site in a local environment using Grunt. To start the Grunt livereload server on your local machine run `grunt serve`.
 
@@ -32,7 +30,7 @@ $ grunt build --url=http://yourdomain.com/path/to/JWShowcase/
 
 To deploy your site, copy the contents of the `dist/` folder to your web root and then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
 
-## Automated Testing
+# Automated Testing
 
 To run Protractor tests locally make sure you have an running selenium standalone server on port 4444. Then execute
 the following command to start testing.
