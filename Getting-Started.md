@@ -1,5 +1,3 @@
-# Getting Started
-
 This page will help you get started with the basic configuration of your JW Showcase site.
 
 The basic steps are simple:
