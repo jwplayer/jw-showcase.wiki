@@ -45,6 +45,10 @@ The JW Showcase application requires you to fill in the following parameters in 
 
    A short description of your website.
 
+ - `playlists`
+
+   Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+
 For more about the parameters, see **Configuration Parameters** below.
 
 ## Configuration Parameters
@@ -71,26 +75,22 @@ Short description of your website. JW Showcase will automatically update the `<m
 
 Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
 
-**footerText**
+**footerText** (optional)
 
 Text that will be placed in the footer of the site.
 
 **featuredPlaylist** (optional)
 
-Your featured playlist ID from the JW Player dashboard. This ID appears in the top carousel of your site's home page.
+Your featured playlist ID from the JW Player dashboard. This ID populates the top carousel of your site's home page.
 
-**playlist** (optional)
-
-Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
-
-**backgroundColor**
+**backgroundColor** (optional)
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
-**JWAdSchedule**
+**JWAdSchedule** (optional)
 
 Not currently implemented
 
-**JWSearchFeed**
+**JWSearchFeed** (optional)
 
 Not currently implemented
