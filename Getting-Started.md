@@ -17,11 +17,11 @@ For instructions on creating players and playlists, see the "Getting Started" Su
 
 ## Step 1: Get the Latest Release
 
-Go to the [releases](https://github.com/jwplayer/jw-showcase/releases) page and download the latest precompiled release.
+Go to the [releases](https://github.com/jwplayer/jw-showcase/releases) page and download the latest precompiled release file (precompiled-static-app.zip).
 
 ## Step 2: Extract the Release Archive
 ​
-Extract the `precompiled-static-app.zip` with Archiver (OS X), WinRAR (Windows) or command `unzip precompiled-static-app.zip -d jw-showcase` (Linux). The directory which contains `index.html` is the webroot of the JW Showcase application.
+Extract the `precompiled-static-app.zip` file with Archiver (OS X), WinRAR (Windows) or command `unzip precompiled-static-app.zip -d jw-showcase` (Linux). The directory which contains `index.html` is the webroot of the JW Showcase application.
 ​
 ## Step 3: Configure the Application
 
