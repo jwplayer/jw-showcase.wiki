@@ -75,6 +75,14 @@ Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /ima
 
 Text that will be placed in the footer of the site.
 
+**featuredPlaylist** (optional)
+
+Your featured playlist ID from the JW Player dashboard. This ID appears in the top carousel of your site's home page.
+
+**playlist** (optional)
+
+Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+
 **backgroundColor**
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
@@ -86,11 +94,3 @@ Not currently implemented
 **JWSearchFeed**
 
 Not currently implemented
-
-**featuredPlaylist** (optional)
-
-Your featured playlist/feed from the JW Player dashboard.
-
-**playlist** (optional)
-
-All playlists/feeds from the JW Player dashboard.
