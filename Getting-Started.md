@@ -1,0 +1,98 @@
+# Getting Started
+
+This page will help you get started with the basic configuration of your JW Showcase site.
+
+The basic steps are simple:
+
+- Create a [JW Player account](https://www.jwplayer.com/pricing/).
+- Upload your video files to JW Platform using either JW Dashboard our our [Platform API](https://developer.jwplayer.com/jw-platform/).
+- Create a player and content playlists in JW Dashboard.
+- Get the JW Showcase release code.
+- Extract the files to your web server.
+- Edit your `config.json` file to customize your site.
+
+## Step 0: Get Set Up with JW Player
+
+For instructions on creating players and playlists, see the "Getting Started" Support topics at [support.jwplayer.com](https://support.jwplayer.com/customer/portal/articles/search?q=jwGetStarted).
+
+## Step 1: Get the Latest Release
+
+Go to the [releases](https://github.com/jwplayer/jw-showcase/releases) page and download the latest precompiled release.
+
+## Step 2: Extract the Release Archive
+​
+Extract the `precompiled-static-app.zip` with Archiver (OS X), WinRAR (Windows) or command `unzip precompiled-static-app.zip -d jw-showcase` (Linux). The directory which contains `index.html` is the webroot of the JW Showcase application.
+​
+## Step 3: Configure the Application
+
+By default, JW Showcase assumes the site is in your top-level web document root (`/`). If you want to use a subdirectory (for example, /video/), edit the `index.html` file and replace the slash in &lt;base href="/"&gt; with your directory (for example, "/video/").
+
+In the JW Showcase root directory you will find the main configuration file, `config.json`. This file contains multiple parameters such as the name, description and video playlists of your site.
+
+The JW Showcase application requires you to fill in the following parameters in the `config.json` file:
+
+ - `player`
+
+   Place the key of your custom created player from the JW Player Dashboard here. Note that this value is the eight-character identifier of the player, not your JW Player license key. To get the player key, in the JW Dashboard go to **Players** &gt; **Tools**. In the **Cloud Hosted Player Libraries** section at the top of the page, select the player you want to use from the **Player Title** drop down. Then, in the **Cloud Player Library URL** field, copy the eight-character value that appears just before `.js`. This value is the Player key.
+
+ - `theme`
+
+   Choose from our available themes (`light` or `dark`).
+
+ - `siteName`
+
+   The title of your website.
+
+ - `description`
+
+   A short description of your website.
+
+For more about the parameters, see **Configuration Parameters** below.
+
+## Configuration Parameters
+
+These are all the configuration parameters for the JW Showcase application's config.json file. This file can be found in the webroot of the application.
+
+**player**
+
+Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com/#/players).
+
+**theme**
+
+Choose between the two available themes `light` or `dark`.
+
+**siteName**
+
+Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
+
+**description**
+
+Short description of your website. JW Showcase will automatically update the meta description to this value after the config is loaded.
+
+**bannerImage**
+
+Location of an external JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
+
+**footerText**
+
+Text that will be placed in the footer.
+
+**backgroundColor**
+
+Override the theme's background color without needing to change CSS (e.g. #ff0000).
+
+**JWAdSchedule**
+
+Not currently implemented
+
+**JWSearchFeed**
+
+Not currently implemented
+
+**featuredPlaylist** (optional)
+
+Your featured playlist/feed from the JW Player dashboard.
+
+**playlist** (optional)
+
+All playlists/feeds from the JW Player dashboard.
