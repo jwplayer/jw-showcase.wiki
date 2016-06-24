@@ -1,5 +1,3 @@
-# Deploying JW Showcase
-
 JW Showcase can be easily deployed by uploading the application to the public web folder of your server. However, since JW Showcase uses pretty URL's (html5Mode) some minor server configuration is required.
 
 ## Apache
