@@ -2,7 +2,7 @@ Most crawlers will only read properties from the static index.html file. JW Show
 
 Because of the above, the properties set in the `config.json` file will not be seen by most crawlers. In order to fix this, you need to edit those values in the index.html file.
 
-# Title / Description
+## Title / Description
 
 There are two title and description elements in the index.html file. The `<title>` and `<meta name="description">` elements are used by most search engines while the `<meta property="og:...">` elements are used by social crawlers (i.e. sharing your site on Facebook or Twitter).
 
@@ -48,6 +48,6 @@ Your index.html will look like this:
 <meta property="og:description" content="My custom description">
 ```
 
-# Social Image
+## Social Image
 
 To add a custom Facebook and Twitter image which is shown when your site is being shared, you need to add an 200 x 200 pixel image to the images folder. Then update the content attribute in the `<meta property="og:image" content="http://yourdomain.com/images/image.png">` tag to the full URL of your image.
