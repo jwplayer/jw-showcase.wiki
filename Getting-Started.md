@@ -79,6 +79,10 @@ Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /ima
 
 Text that will be placed in the footer of the site.
 
+**playlists**
+
+Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+
 **featuredPlaylist** (optional)
 
 Your featured playlist ID from the JW Player dashboard. This ID populates the top carousel of your site's home page.
