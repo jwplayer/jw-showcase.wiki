@@ -5,6 +5,7 @@ Building from source is not required to create a JW Showcase site and should onl
 Make sure you have [Node, NPM](https://nodejs.org) and [Compass](http://compass-style.org/) installed on your machine, then install Grunt and Bower globally using NPM.
 
 ```
+$ gem install compass
 $ npm i grunt-cli -g
 $ npm i bower -g
 ```
@@ -12,14 +13,8 @@ $ npm i bower -g
 Install NPM and Bower dependencies:
 
 ```
-$ cd /path/to/source/
+$ cd /path/to/showcase-source/
 $ npm install
-```
-
-Install [Compass](http://compass-style.org/) (requires Ruby):
-
-```
-$ gem install compass
 ```
 
 ## Testing Locally
