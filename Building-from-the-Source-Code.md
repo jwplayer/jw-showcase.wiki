@@ -16,6 +16,12 @@ $ cd /path/to/source/
 $ npm install
 ```
 
+Install [Compass](http://compass-style.org/) (requires Ruby):
+
+```
+$ gem install compass
+```
+
 ## Testing Locally
 
 You can test your site in a local environment using Grunt. To start the Grunt livereload server on your local machine run `grunt serve`.
