@@ -71,4 +71,5 @@ By default, JW Showcase assumes the site is in your top-level web document root.
       <ReplaceKeyPrefixWith>video/#/</ReplaceKeyPrefixWith>
     </Redirect>
   </RoutingRule>
+</RoutingRules>
 ```
