@@ -61,14 +61,14 @@ By default, JW Showcase assumes the site is in your top-level web document root.
 
 ```
 <RoutingRules>
-    <RoutingRule>
-        <Condition>
-            <KeyPrefixEquals>video/</KeyPrefixEquals>
-            <HttpErrorCodeReturnedEquals>404</HttpErrorCodeReturnedEquals>
-        </Condition>
-        <Redirect>
-            <HostName>yourdomain.com</HostName>
-            <ReplaceKeyPrefixWith>video/#/</ReplaceKeyPrefixWith>
-        </Redirect>
-    </RoutingRule>
+  <RoutingRule>
+    <Condition>
+      <KeyPrefixEquals>video/</KeyPrefixEquals>
+      <HttpErrorCodeReturnedEquals>404</HttpErrorCodeReturnedEquals>
+    </Condition>
+    <Redirect>
+      <HostName>yourdomain.com</HostName>
+      <ReplaceKeyPrefixWith>video/#/</ReplaceKeyPrefixWith>
+    </Redirect>
+  </RoutingRule>
 ```
