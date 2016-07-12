@@ -17,7 +17,9 @@ $ cd /path/to/showcase-source/
 $ npm install
 ```
 
-To generate your site, run `grunt build`, copy the contents of the resulting `dist/` folder to your web root, then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
+## Generating your Site
+
+To generate your Showcase site, run `grunt build`, copy the contents of the resulting `dist/` folder to your web root, then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
 
 ## Specifying a Custom Path to Your Showcase
 
