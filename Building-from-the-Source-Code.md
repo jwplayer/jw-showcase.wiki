@@ -17,21 +17,21 @@ $ cd /path/to/showcase-source/
 $ npm install
 ```
 
-## Testing Locally
+To generate your site, run `grunt build`, copy the contents of the resulting `dist/` folder to your web root, then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
 
-You can test your site in a local environment using Grunt. To start the Grunt livereload server on your local machine run `grunt serve`.
+## Specifying a Custom Path to Your Showcase
 
-If you want to build the ready-to-release application run `grunt build`.
-
-Use the `--url` option to define the URL of your location where the JW Showcase application will run. This will populate the `<base href="">` tag and `<meta property="og:image">` tags with your url.
+By default, Showcase apps are assumed to be in the root level (`/`) of your site. If you want to specify a different location (for example, `/videos`), you can specify the path using the `--url` option when you run grunt. This will populate the `<base href="">` tag and `<meta property="og:image">` tags in your site with your url.
 
 ```
 $ grunt build --url=http://yourdomain.com/path/to/JWShowcase/
 ```
 
-To deploy your site, copy the contents of the `dist/` folder to your web root and then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
+## Testing Locally
 
-## Automated Testing
+You can test your site in a local environment using Grunt. To start the Grunt livereload server on your local machine run `grunt serve`.
+
+### Automated Testing
 
 To run Protractor tests locally make sure you have an running selenium standalone server on port 4444. Then execute
 the following command to start testing.
