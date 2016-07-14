@@ -52,7 +52,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
 For more about the parameters, see **Configuration Parameters** below.
 
-## Configuration Parameters
+### Configuration Parameters
 
 These are all the configuration parameters for the JW Showcase application's `config.json` file. This file can be found in the webroot of the application.
 
