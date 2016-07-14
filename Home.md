@@ -4,6 +4,7 @@ Topics for general users:
 * [[Deploying JW Showcase]]
 * [[Search engines and social sharing]]
 * [[Support and Reporting Issues]]
+* [[FAQ]]
 
 Topics for advanced users:
 
