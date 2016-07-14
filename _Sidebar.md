@@ -10,3 +10,4 @@
 * [[Building from the Source Code]]
 * [[Contributing to the Project]]
 * [[Support and Reporting Issues]]
+* [[FAQ]]
