@@ -6,8 +6,9 @@ The basic steps are simple:
 - Upload your video files to JW Platform using either JW Dashboard our our [Platform API](https://developer.jwplayer.com/jw-platform/).
 - Create a player and content playlists in JW Dashboard.
 - Get the JW Showcase release code.
-- Extract the files to your web server.
+- Extract the files from the release Zip.
 - Edit your `config.json` file to customize your site.
+- Copy the Showcase files to your web server.
 
 ## Step 0: Get Set Up with JW Player
 
