@@ -6,4 +6,4 @@ A: Your site is not (or improperly) configured for URL rewriting, which is requi
 
 ### Q: Why am I getting the error "{{ rootVm.dataStore.error.message }}" when I try to load my site?
 
-A: By default, JW Showcase assumes the site is in your top-level web document root (/). If you want to use a subdirectory (for example, /video/), edit the index.html file and replace the slash in <base href="/"> with your directory (for example, "/video/").
+A: By default, JW Showcase assumes the site is in your top-level web document root (/). If you want to use a subdirectory (for example, /video/), edit the index.html file and replace the slash in <base href="/"> with your subdirectory (for example, "/video/").
