@@ -24,7 +24,7 @@ Extract the `precompiled-static-app.zip` file with Archiver (OS X), WinRAR (Wind
 ​
 ## Step 3: Configure the Application
 
-By default, JW Showcase assumes the site is in your top-level web document root (`/`). If you want to use a subdirectory (for example, /video/), edit the `index.html` file and replace the slash in &lt;base href="/"&gt; with your directory (for example, "/video/").
+By default, JW Showcase assumes the site is in your top-level web document root (`/`). If you want to use a subdirectory (for example, /video/), edit the `index.html` file and replace the slash in &lt;base href="/"&gt; with your subdirectory (for example, "/video/").
 
 In the JW Showcase root directory you will find the main configuration file, `config.json`. This file contains multiple parameters such as the name, description and video playlists of your site.
 
