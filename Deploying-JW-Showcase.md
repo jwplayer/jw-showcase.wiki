@@ -34,7 +34,7 @@ location / {
 }
 ```
 
-By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/video/), change the paths in the example above to your path. For example, to use `http://yourdomain.com/video/`, replace `location /` with `location /video`.
+By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/video/), create a new location block for /videos/. For example, to use `http://yourdomain.com/video/`, use `location /video`.
 
 Read more about the try_files directive in the
 [Nginx docs](http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files)
