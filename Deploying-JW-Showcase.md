@@ -57,18 +57,18 @@ In the [Amazon S3 Console](https://console.aws.amazon.com/s3/home), add the foll
 </RoutingRules>
 ```
 
-By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/video/), use this rule:
+By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/videos/), use this rule:
 
 ```
 <RoutingRules>
   <RoutingRule>
     <Condition>
-      <KeyPrefixEquals>video/</KeyPrefixEquals>
+      <KeyPrefixEquals>videos/</KeyPrefixEquals>
       <HttpErrorCodeReturnedEquals>404</HttpErrorCodeReturnedEquals>
     </Condition>
     <Redirect>
       <HostName>yourdomain.com</HostName>
-      <ReplaceKeyPrefixWith>video/#/</ReplaceKeyPrefixWith>
+      <ReplaceKeyPrefixWith>videos/#/</ReplaceKeyPrefixWith>
     </Redirect>
   </RoutingRule>
 </RoutingRules>
