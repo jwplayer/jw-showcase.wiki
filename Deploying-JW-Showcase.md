@@ -19,7 +19,7 @@ JW Showcase includes a `.htaccess` file with configuration rules that should wor
 </VirtualHost>
 ```
 
-By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/video/), change the paths in the example above to your paths. For example, to use `http://yourdomain.com/video/``, replace /var/www` with `/var/www/video`.
+By default, JW Showcase assumes the site is in your top-level web document root. If you want to use a subdirectory (for example, http://yourdomain.com/videos/), change the paths in the example above to your paths. For example, to use `http://yourdomain.com/videos/``, replace /var/www` with `/var/www/videos`.
 
 Read more about RewriteRules in virtual hosts in the [Apache documentation](https://httpd.apache.org/docs/2.4/rewrite/vhosts.html)
 
