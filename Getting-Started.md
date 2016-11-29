@@ -78,7 +78,7 @@ Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /ima
 
 **playlists**
 
-Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
 
 **footerText** (optional)
 
@@ -86,19 +86,24 @@ Text that will be placed in the footer of the site.
 
 **featuredPlaylist** (optional)
 
-Your featured playlist ID from the JW Player dashboard. This ID populates the top carousel of your site's home page.
+An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page.
 
 **backgroundColor** (optional)
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
+**recommendationsPlaylist** (optional, v3.0.0 and later)
+
+The eight-character Playlist ID of the Recommendations playlist that you want to use to populate the "Related Videos" shelf in your site. Note that Recommendations requires a JW Player Enterprise license. For more information about Recommendations playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2191721-jw-recommendations).
+
+**searchPlaylist** (optional, v3.0.0 and later)
+
+The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). 
+
 **JWAdSchedule** (optional)
 
 Not currently implemented.
 
-**JWSearchFeed** (optional)
-
-Not currently implemented.
 
 ## Step 4: Copy the Showcase Files to Your Web Server
 
