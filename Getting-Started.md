@@ -48,7 +48,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `playlists`
 
-   Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+   Eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
 
 For more about the parameters, see **Configuration Parameters** below.
 
