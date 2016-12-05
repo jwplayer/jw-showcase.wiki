@@ -100,6 +100,10 @@ The eight-character Playlist ID of the Recommendations playlist that you want to
 
 The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). 
 
+**enableContinueWatching** (v3.0.0 and later)
+
+Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
+
 **JWAdSchedule** (optional)
 
 Not currently implemented.
