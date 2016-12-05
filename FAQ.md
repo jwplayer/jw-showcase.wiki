@@ -11,3 +11,7 @@ A: By default, JW Showcase assumes the site is in your top-level web document ro
 ### Q: How do I upgrade my Showcase to the latest version?
 
 A: If you haven't customized the Showcase HTML or CSS files, download the latest precompiled static app Zip file from the [Releases page](https://github.com/jwplayer/jw-showcase/releases) and overwrite all the Showcase files and folders on your server **EXCEPT** the **config.json** file. If you have customized your Showcase, you will need to transfer your changes to the newer files. We recommend using a versioning tool like Git to track and merge changes from version to version.
+
+### Q: Why aren't my users seeing the social sharing buttons?
+
+A: We have had reports of this occurring when the user is running an ad blocker in his or her browser.
