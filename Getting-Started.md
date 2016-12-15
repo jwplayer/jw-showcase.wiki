@@ -1,4 +1,4 @@
-This page will help you get started with the basic configuration of your JW Showcase site.
+This page will help you get started with the basic configuration of your JW Showcase site. For a visual walkthrough of these steps, see [this JW Player support article](https://support.jwplayer.com/customer/en/portal/articles/2618634-getting-start-with-jw-showcase-for-web).
 
 The basic steps are simple:
 
