@@ -2,7 +2,7 @@
 
 * [[Getting Started]]
   * [[Configuration parameters|getting-started#configuration-parameters]]
-  * [[Adding Custom HTML to Your Site Footer]]
+* [[Adding Custom HTML to Your Site Footer]]
 * [[Deploying JW Showcase]]
   * [[Apache|deploying-jw-showcase#apache]]
   * [[Nginx|deploying-jw-showcase#nginx]]
