@@ -1,10 +1,9 @@
 Topics for general users:
 
 * [[Getting Started]]
+  * [[Configuration parameters|getting-started#configuration-parameters]]
+  * [[Adding Custom HTML to Your Site Footer]]
 * [[Deploying JW Showcase]]
-* [[Search engines and social sharing]]
-* [[Support and Reporting Issues]]
-* [[FAQ]]
 
 Topics for advanced users:
 
