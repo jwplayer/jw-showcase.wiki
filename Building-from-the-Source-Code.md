@@ -19,6 +19,24 @@ $ npm install
 
 ## Generating your Site
 
+### Important note about Bower linking jw-showcase-lib 
+
+The core Showcase code is contained in a central library called `jw-show-case-lib`. This code is imported into your jw-showcase project as a Bower dependency. If you want to make significant changes to the source code of your Showcase app, we recommended that you clone the `jw-showcase-lib` repository and then `bower link` the repository. This will ensure that you can track your `jw-showcase-lib` changes in Git, and that they aren't overwritten if you run `bower update`.
+
+Here are the are the steps (assuming you are in the `jw-showcase` directory):
+
+```$ cd ..
+$ git clone https://github.com/jwplayer/jw-showcase-lib.git
+$ cd jw-showcase-lib
+$ bower link
+$ cd ../jw-showcase
+$ bower link jw-showcase-lib
+```
+
+All changes are now made to the linked `jw-showcase-lib` directory and not overwritten if you run `bower update` or `git pull` in your main `jw-showcase` project.
+
+### Generating your site
+
 To generate your Showcase site, run `grunt build`, copy the contents of the resulting `dist/` folder to your web root, then follow the instructions in [Getting Started](https://github.com/jwplayer/JW Showcase/wiki/Getting-Started).
 
 ## Specifying a Custom Path to Your Showcase
