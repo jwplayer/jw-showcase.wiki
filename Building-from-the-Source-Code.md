@@ -25,7 +25,8 @@ The core Showcase code is contained in a central library called `jw-show-case-li
 
 Here are the are the steps (assuming you are in the `jw-showcase` directory):
 
-```$ cd ..
+```
+$ cd ..
 $ git clone https://github.com/jwplayer/jw-showcase-lib.git
 $ cd jw-showcase-lib
 $ bower link
