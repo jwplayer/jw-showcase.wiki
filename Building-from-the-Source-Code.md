@@ -2,6 +2,10 @@ Building from source is not required to create a JW Showcase site and should onl
 
 ## Install Required Tools
 
+Clone the JW Showcase source code:
+
+`git clone https://github.com/jwplayer/jw-showcase.git`
+
 Make sure you have [Node, NPM](https://nodejs.org) and [Compass](http://compass-style.org/) installed on your machine, then install Grunt and Bower globally using NPM.
 
 ```
