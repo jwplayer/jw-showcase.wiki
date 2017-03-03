@@ -1,7 +1,4 @@
-# Customizing JW Showcase 
-
 You can override the content and appearance of some of your site's elements by using your own HTML templates and CSS.
-
 
 ## Components that Can Be Customized
 
