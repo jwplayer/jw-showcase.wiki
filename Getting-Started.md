@@ -82,7 +82,7 @@ Controls whether or not title and description text overlays appear on the poster
 
 ** enableHeader**
 
-Controls whether or not the site header (banner image, hamburger menu, etc.) are shown.
+Controls whether or not the site header (banner image, hamburger menu, etc.) are shown. Default is "true".
 
 **featuredPlaylist** (optional)
 
