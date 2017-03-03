@@ -74,7 +74,7 @@ Controls whether or not users see the "Continue Watching" shelf in the app and t
 
 **enableCookieNotice**
 
-Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "salse" by default. 
+Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
 
 **enableFeaturedText**
 
