@@ -9,6 +9,7 @@
   * [[Amazon S3|deploying-jw-showcase#amazon-s3]]
 * [[Search Engines and Social Sharing]]
 * [[Building from the Source Code]]
+  * [[Customizing JW Showcase]]
 * [[Contributing to the Project]]
 * [[Support and Reporting Issues]]
 * [[FAQ]]

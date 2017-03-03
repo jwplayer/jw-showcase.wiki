@@ -8,4 +8,5 @@ Topics for general users:
 Topics for advanced users:
 
 * [[Building from the Source Code]]
+  * [[Customizing JW Showcase]]
 * [[Contributing to the Project]]

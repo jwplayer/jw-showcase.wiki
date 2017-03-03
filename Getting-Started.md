@@ -54,43 +54,47 @@ For more about the parameters, see **Configuration Parameters** below.
 
 ### Configuration Parameters
 
-These are all the configuration parameters for the JW Showcase application's `config.json` file. This file can be found in the webroot of the application.
+These are the available configuration parameters for the JW Showcase application's `config.json` file. This file can be found in the webroot of the application.
 
-**player**
+**backgroundColor** (optional)
 
-Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com/#/players).
-
-**theme**
-
-Choose between the two available themes `light` or `dark`.
-
-**siteName**
-
-Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
-
-**description**
-
-Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
+Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
 **bannerImage**
 
 Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
 
-**playlists**
+**description**
 
-The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
 
-**footerText** (optional)
+**enableContinueWatching** (v3.0.0 and later)
 
-Text that will be placed in the footer of the site.
+Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
+
+**enableCookieNotice**
+
+Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "salse" by default. 
+
+**enableFeaturedText**
+
+Controls whether or not title and description text overlays appear on the poster images in the Featured (top) shelf. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
 
 **featuredPlaylist** (optional)
 
 An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page.
 
-**backgroundColor** (optional)
+**footerText** (optional)
 
-Override the theme's background color without needing to change CSS (e.g. #ff0000).
+Text that will be placed in the footer of the site.
+
+**player**
+
+Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com/#/players).
+
+**playlists**
+
+The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
@@ -100,13 +104,13 @@ The eight-character Playlist ID of the Recommendations playlist that you want to
 
 The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). 
 
-**enableContinueWatching** (v3.0.0 and later)
+**siteName**
 
-Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
+Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
 
-**JWAdSchedule** (optional)
+**theme**
 
-Not currently implemented.
+Choose between the two available themes `light` or `dark`.
 
 
 ## Step 4: Copy the Showcase Files to Your Web Server
