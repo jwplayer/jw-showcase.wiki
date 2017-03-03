@@ -80,6 +80,10 @@ Controls whether or not users see a popup notice about cookie the first time the
 
 Controls whether or not title and description text overlays appear on the poster images in the Featured (top) shelf. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
 
+** enableHeader**
+
+Controls whether or not the site header (banner image, hamburger menu, etc.) are shown.
+
 **featuredPlaylist** (optional)
 
 An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page.
