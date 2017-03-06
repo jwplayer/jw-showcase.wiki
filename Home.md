@@ -4,6 +4,10 @@ Topics for general users:
   * [[Configuration parameters|getting-started#configuration-parameters]]
 * [[Adding Custom HTML to Your Site Footer]]
 * [[Deploying JW Showcase]]
+  * [[Apache|deploying-jw-showcase#apache]]
+  * [[Nginx|deploying-jw-showcase#nginx]]
+  * [[Amazon S3|deploying-jw-showcase#amazon-s3]]
+* [[Search Engines and Social Sharing]]
 
 Topics for advanced users:
 
@@ -11,3 +15,5 @@ Topics for advanced users:
   * [[Customizing JW Showcase]]
   * [[Adding-Disqus-comments-to-your-JW-Showcase]]
 * [[Contributing to the Project]]
+* [[Support and Reporting Issues]]
+* [[FAQ]]
