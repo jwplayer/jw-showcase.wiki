@@ -1,9 +1,7 @@
-# Add Disqus to your JW Showcase
-
 ## Prerequisites
 
 - You have some skills in HTML, CSS and JS.
-- You need to setup a local develop environment. Go to 
+- You need to setup a local Showcase develop environment. Go to 
 [Building from the Source Code](Building-from-the-Source-Code#install-required-tools) and follow the 
 'Install Required Tools' steps. 
 - You have a [Disqus](https://disqus.com/) account and [created a website](https://disqus.com/admin/create/).
@@ -11,8 +9,7 @@
 
 ## HTML
 
-The Disqus widget can be placed on the position of your liking, but I wouldn't recommend placing it above the video 
-player. Open the following file `bower_components/jw-showcase-lib/views/video/video.html` in your editor.
+The Disqus widget can be placed on the position of your liking, but I wouldn't recommend placing it above the video player. Open the following file `bower_components/jw-showcase-lib/views/video/video.html` in your editor.
 
 Place the following HTML where you want the widget to appear.
 
@@ -46,7 +43,7 @@ between the 'Related videos' and 'Footer' like this:
 
 Optionally you can change or remove the title.
 
-## SCSS
+## SCSS Styling
 
 In order to change the appearance of the title and widget background we need to add some custom SCSS. Open the 
 `app/styles/main.scss` in your editor and insert the following code at the bottom of file.
