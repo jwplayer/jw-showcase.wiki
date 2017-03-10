@@ -3,7 +3,7 @@ This page will help you get started with the basic configuration of your JW Show
 The basic steps are simple:
 
 - Create a [JW Player account](https://www.jwplayer.com/pricing/).
-- Upload your video files to JW Platform using either JW Dashboard our our [Platform API](https://developer.jwplayer.com/jw-platform/).
+- Upload your video files to JW Platform or register external video URLs [using either JW Dashboard](https://support.jwplayer.com/customer/portal/articles/1920164-adding-videos-to-your-jw-player-library) or our [Platform API](https://developer.jwplayer.com/jw-platform/).
 - Create a player and content playlists in JW Dashboard.
 - Get the JW Showcase release code.
 - Extract the files from the release Zip.
