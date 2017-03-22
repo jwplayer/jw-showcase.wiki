@@ -78,7 +78,9 @@ Controls whether or not users see a popup notice about cookie the first time the
 
 **enableFeaturedText**
 
-Controls whether or not title and description text overlays appear on the poster images in the Featured (top) shelf. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
+Controls whether or not title and description text overlays appear on the poster images in the Featured (top) shelf. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false". 
+
+This global setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledFeaturedText" and set to either "true" or "false".
 
 **enableHeader**
 
