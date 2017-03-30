@@ -84,7 +84,7 @@ This global setting can be overridden by creating a custom parameter in a playli
 
 **enableHeader**
 
-Controls whether or not the site header (banner image, hamburger menu, etc.) are shown. Default is "true".
+Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true".
 
 **featuredPlaylist** (optional)
 
