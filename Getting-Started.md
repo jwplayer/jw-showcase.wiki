@@ -48,7 +48,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `playlists`
 
-   Eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+   Eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site. For optimal performance and user experience, we recommend a maximum of 10 playlists. 
 
 For more about the parameters, see **Configuration Parameters** below.
 
@@ -88,7 +88,7 @@ Controls whether or not the site header (banner image, hamburger menu, search bo
 
 **featuredPlaylist** (optional)
 
-An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page.
+An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page. For optimal performance and user experience, we recommend a maximum of 10 videos in the playlist that you specify.
 
 **footerText** (optional)
 
