@@ -41,7 +41,9 @@ Read more about the try_files directive in the
 
 ## Amazon S3
 
-In the [Amazon S3 Console](https://console.aws.amazon.com/s3/home), add the following snippet to the bucket `redirection rules` in the bucket's Properties panel and change yourdomain.com to your actual domain. For more information about editing bucket properties, see the [Amazon S3 documentation](http://docs.aws.amazon.com/AmazonS3/latest/dev/HowDoIWebsiteConfiguration.html).
+In the [Amazon S3 Console](https://console.aws.amazon.com/s3/home), enable static website hosting on the bucket where your Showcase files are stored. Set both the 'Index document' and 'Error document' fields to *index.html*.
+
+Next, add the following snippet to the `Redirection rules` in the bucket's Properties panel and change yourdomain.com to your website hostname. For more information about editing bucket properties, see the [Amazon S3 documentation](http://docs.aws.amazon.com/AmazonS3/latest/dev/HowDoIWebsiteConfiguration.html).
 
 ```
 <RoutingRules>
