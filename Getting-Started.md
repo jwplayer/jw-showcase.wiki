@@ -140,25 +140,25 @@ Controls if the shelve should be featured on your dashboard.
 
 Controls whether or not title and description text overlays appear on the poster images. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledText" and set to either "true" or "false".
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableText" and set to either "true" or "false".
 
 **content[].enablePreview** (optional, v3.3.0 and later)
 
 Controls whether or not preview images are shown in the posters. It is "true" by default for the featured and continue watching shelves.
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledPreview" and set to either "true" or "false".
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false".
 
 **content[].enableTitle** (optional, v3.3.0 and later)
 
 Controls whether or not the shelve title is shown. It is "true" by default.
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledTitle" and set to either "true" or "false".
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false".
 
 **content[].backgroundColor** (optional, v3.3.0 and later)
 
 Set a custom shelve background color.
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledTitle" and set to either "true" or "false".
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.backgroundColor".
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
