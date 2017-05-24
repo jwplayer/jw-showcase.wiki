@@ -22,19 +22,21 @@ Assuming you have the following config.json:
 
 ```
 {
+    "version": "2",
     "player": "ihWAPEHr",
     "theme": "light",
     "siteName": "My custom site",
     "description": "My custom description",
-    "bannerImage": "images/logo.png",
     "footerText": "Powered by JW Player",
-    "backgroundColor": "",
-    "JWAdSchedule": "hRe43QTn",
-    "JWSearchFeed": "3dGHBvc4",
-    "featuredPlaylist": "lrYLc95e",
-    "playlists": [
-        "WXu7kuaW"
-    ]
+    "options": {
+        "backgroundColor": "",
+    },
+    "content": [{
+        "playlistId": "WXu7kuaw"
+    }],
+    "assets": {
+      "banner": "images/logo.png"
+    }
 }
 ```
 
@@ -48,6 +50,12 @@ Your index.html will look like this:
 <meta property="og:description" content="My custom description">
 ```
 
+## Icons
+
+By default Showcase includes icons in various sizes. To use custom icons replace these icons by your own icons in the corresponding size.
+
 ## Social Image
 
-To add a custom Facebook and Twitter image which is shown when your site is being shared, you need to add an 200 x 200 pixel image to the images folder. Then update the content attribute in the `<meta property="og:image" content="http://yourdomain.com/images/image.png">` tag to the full URL of your image.
+To add a custom Facebook and Twitter image which is shown when your site is being shared, you need to add an image (200x200 pixel minimum) to the images folder. 
+Then update the content attribute in the `<meta property="og:image" content="http://yourdomain.com/images/image.png">` tag to the full URL of your image.
+If you have replaced all of the icons in the above step, you can use the `images/icon-256x256.png` as well.

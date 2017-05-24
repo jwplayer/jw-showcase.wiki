@@ -46,9 +46,9 @@ The JW Showcase application requires you to fill in the following parameters in 
 
    A short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
 
- - `playlists`
+ - `content`
 
-   Eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site. For optimal performance and user experience, we recommend a maximum of 10 playlists. 
+   Define which and how playlist's should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. 
 
 For more about the parameters, see **Configuration Parameters** below.
 
@@ -56,51 +56,109 @@ For more about the parameters, see **Configuration Parameters** below.
 
 These are the available configuration parameters for the JW Showcase application's `config.json` file. This file can be found in the webroot of the application.
 
-**backgroundColor** (optional)
+**theme**
 
-Override the theme's background color without needing to change CSS (e.g. #ff0000).
-
-**bannerImage**
-
-Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
-
-**description**
-
-Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
-
-**enableContinueWatching** (v3.0.0 and later)
-
-Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
-
-**enableCookieNotice**
-
-Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
-
-**enableFeaturedText**
-
-Controls whether or not title and description text overlays appear on the poster images in the Featured (top) shelf. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false". 
-
-This global setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledFeaturedText" and set to either "true" or "false".
-
-**enableHeader**
-
-Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true".
-
-**featuredPlaylist** (optional)
-
-An eight-character playlist ID from your JW Player dashboard. This ID populates the top carousel of your site's home page. For optimal performance and user experience, we recommend a maximum of 10 videos in the playlist that you specify.
-
-**footerText** (optional)
-
-Text that will be placed in the footer of the site.
+Choose between the two available themes `light` or `dark`.
 
 **player**
 
 Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com/#/players).
 
-**playlists**
+**siteName**
 
-The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site.
+Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
+
+**description**
+
+Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
+
+**footerText** (optional)
+
+Text that will be placed in the footer of the site.
+
+**options.backgroundColor** (optional)
+
+Override the theme's background color without needing to change CSS (e.g. #ff0000).
+
+**options.highlightColor** (v3.4.0 and later, optional)
+
+Override the theme's primary color without needing to change CSS (e.g. #ff0000). This option will added in version 3.4.0.
+
+**options.enableContinueWatching** (v3.0.0 and later, optional)
+
+Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
+
+**options.enableCookieNotice** (optional)
+
+Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
+
+**options.enableHeader** (optional)
+
+Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true".
+
+**assets.banner** (optional, v3.3.0 and later)
+
+Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
+
+**content** (optional, v3.3.0 and later)
+
+Define which and how playlist's should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelve separately.
+
+```
+{
+  content: [{
+    "playlistId": "lrYLc95e",
+    "featured": true
+  }, {
+    "playlistId": "continue-watching",
+    "enableText": false
+  }, {
+    "playlistId": "WXu7kuaW",
+    "backgroundColor": "#ff0000"
+  }]  
+}
+```  
+
+**content[].playlistId** (v3.3.0 and later)
+
+The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site. 
+
+It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. With this you can change the position and look of these shelves. Example:
+
+```
+{
+  "playlistId": "continue-watching",
+  "enableText": false
+}
+```  
+
+**content[].featured** (optional, v3.3.0 and later)
+
+Controls if the shelve should be featured on your dashboard.
+
+**content[].enableText** (optional, v3.3.0 and later)
+
+Controls whether or not title and description text overlays appear on the poster images. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledText" and set to either "true" or "false".
+
+**content[].enablePreview** (optional, v3.3.0 and later)
+
+Controls whether or not preview images are shown in the posters. It is "true" by default for the featured and continue watching shelves.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledPreview" and set to either "true" or "false".
+
+**content[].enableTitle** (optional, v3.3.0 and later)
+
+Controls whether or not the shelve title is shown. It is "true" by default.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledTitle" and set to either "true" or "false".
+
+**content[].backgroundColor** (optional, v3.3.0 and later)
+
+Set a custom shelve background color.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enabledTitle" and set to either "true" or "false".
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
@@ -109,15 +167,6 @@ The eight-character Playlist ID of the Recommendations playlist that you want to
 **searchPlaylist** (optional, v3.0.0 and later)
 
 The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). 
-
-**siteName**
-
-Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
-
-**theme**
-
-Choose between the two available themes `light` or `dark`.
-
 
 ## Step 4: Copy the Showcase Files to Your Web Server
 
