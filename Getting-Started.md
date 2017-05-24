@@ -102,7 +102,7 @@ Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /ima
 
 **content** (optional, v3.3.0 and later)
 
-Define which and how playlist's should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelve separately.
+Define which and how content playlists should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelf separately.
 
 ```
 {
@@ -134,7 +134,7 @@ It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. 
 
 **content[].featured** (optional, v3.3.0 and later)
 
-Controls if the shelve should be featured on your dashboard.
+Controls if the playlist should be used as the large "Featured" shelf on your Showcase home page.
 
 **content[].enableText** (optional, v3.3.0 and later)
 
@@ -144,19 +144,19 @@ This setting can be overridden by creating a custom parameter in a playlist's me
 
 **content[].enablePreview** (optional, v3.3.0 and later)
 
-Controls whether or not preview images are shown in the posters. It is "true" by default for the featured and continue watching shelves.
+Controls whether or not animated preview images are shown in the poster images when a user hovers over the image. It is "true" by default for the Featured and Continue Watching shelves. Images are not animated on mobile browsers.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false".
 
 **content[].enableTitle** (optional, v3.3.0 and later)
 
-Controls whether or not the shelve title is shown. It is "true" by default.
+Controls whether or not the shelf title is shown. It is "true" by default.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false".
 
 **content[].backgroundColor** (optional, v3.3.0 and later)
 
-Set a custom shelve background color.
+Set a custom shelf background color.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.backgroundColor".
 
