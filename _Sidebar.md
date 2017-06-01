@@ -10,6 +10,7 @@
 * [[Search Engines and Social Sharing]]
 * [[Building from the Source Code]]
   * [[Customizing JW Showcase]]
+  * [[Building a Progressive Web App with Showcase]]
   * [[Adding-Disqus-comments-to-your-JW-Showcase]]
 * [[Contributing to the Project]]
 * [[Support and Reporting Issues]]
