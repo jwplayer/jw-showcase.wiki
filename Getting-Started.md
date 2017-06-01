@@ -170,4 +170,4 @@ The eight-character Playlist ID of the Search playlist that you want to use to e
 
 ## Step 4: Copy the Showcase Files to Your Web Server
 
-Make sure you copy all the files and directories, including the `.htaccess` file. Mac OS Finder and Windows File Explorer usually treat `.htaccess` as a system file and thus don't show it by default.
+Make sure you copy all the files and directories, including the `.htaccess` file, from the `dist/` folder. Mac OS Finder and Windows File Explorer usually treat `.htaccess` as a system file and thus don't show it by default.
