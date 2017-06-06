@@ -82,10 +82,6 @@ Text that will be placed in the footer of the site.
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
-**options.highlightColor** (v3.4.0 and later, optional)
-
-Override the theme's primary color without needing to change CSS (e.g. #ff0000). This option will added in version 3.4.0.
-
 **options.enableContinueWatching** (v3.0.0 and later, optional)
 
 Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
