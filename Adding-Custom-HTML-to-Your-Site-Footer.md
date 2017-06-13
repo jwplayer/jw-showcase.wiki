@@ -1,5 +1,3 @@
-## Adding Custom HTML to Your Site Footer
-
 You can override the content in your site's footer by using a script directive containing your own HTML. We recommend only adding basic HTML this way. If you want to add more elaborate code to the footer, [edit your source code](https://github.com/jwplayer/jw-showcase/wiki/Customizing-JW-Showcase).
 
 To customize the footer in your site:
