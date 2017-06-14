@@ -1,3 +1,5 @@
+**Important:** These instructions are only relevant if you are building from the JW Showcase source code. They cannot be used with the precompiled app (i.e., the precompiled-static-app.zip download).
+
 If you are unfamiliar with PWAs, read [Google's Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/) page to learn more.
 
 The JW Showcase PWA enables users to save your Showcase as an icon on the homescreen of their mobile device. When the user taps the icon, it opens your Showcase in a "chromeless" user experience, just like a native app. The Showcase PWA also enables users to save videos to their device for offline viewing (Android devices only).

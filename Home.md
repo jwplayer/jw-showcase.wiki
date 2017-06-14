@@ -14,6 +14,7 @@ Topics for advanced users:
 
 * [[Building from the Source Code]]
   * [[Customizing JW Showcase]]
+  * [[Building a Custom JW Showcase Theme]]
   * [[Building a Progressive Web App with Showcase]]
   * [[Adding-Disqus-comments-to-your-JW-Showcase]]
 * [[Contributing to the Project]]
