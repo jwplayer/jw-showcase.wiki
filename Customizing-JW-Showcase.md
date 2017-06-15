@@ -1,4 +1,4 @@
-**Important:** These instructions are only relevant if you are building from the JW Showcase source code. They cannot be used with the precompiled app (i.e., the precompiled-static-app.zip download).
+**Important:** These instructions are only relevant if you are building from the JW Showcase source code. They cannot be used with the precompiled app (i.e., the **precompiled-static-app.zip** download).
 
 You can override the content and appearance of some of your site's elements by using your own HTML templates and CSS.
 
