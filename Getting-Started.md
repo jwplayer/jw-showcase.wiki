@@ -38,7 +38,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `theme`
 
-   Choose from our available themes (`light` or `dark`).
+   Choose from our available themes (`light`, `dark` or `blue`).
 
  - `siteName`
 
@@ -60,7 +60,7 @@ These are the available configuration parameters for the JW Showcase application
 
 **theme**
 
-Choose between the two available themes `light` or `dark`.
+Choose between the available themes `light`, `dark` or `blue`.
 
 **player**
 
@@ -78,49 +78,13 @@ Short description of your website. JW Showcase will automatically update the `<m
 
 Text that will be placed in the footer of the site.
 
-**options.backgroundColor** (optional)
+**assets.banner** (optional, v3.3.0 and later)
 
-Override the theme's background color without needing to change CSS (e.g. #ff0000).
+Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. **/images/logo.png**).
 
-**options.highlightColor** (v3.4.0 and later, optional)
+**content**
 
-Override the theme's primary color without needing to change CSS (e.g. #ff0000).
-
-**options.enableContinueWatching** (v3.0.0 and later, optional)
-
-Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
-
-**options.enableCookieNotice** (optional)
-
-Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
-
-**options.enableHeader** (optional)
-
-Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true".
-
-**options.enableTags** (v3.4.0 and later, optional)
-
-Controls whether or not the video tags are shown in the video description. Tags are clickable and will navigate to a tag page which lists all video's containing that tag.  
-
-**options.cast** (v3.4.0 and later, optional)
-
-This option will be reflected directly to jwplayer's cast settings
-
-**options.rightRail.enabled**
-
-Controls whether or not the right rail playlist should be visible. If you enable this option will hide the shelve below the video player.
-
-**options.useRecommendationPlaylist**
-
-Set this option to true if you want to use the recommendations as player playlist.
-
-**assets.banner** (v3.3.0 and later, optional)
-
-Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
-
-**content** (v3.3.0 and later, optional)
-
-Define which and how content playlists should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelf separately.
+Use the `content' array to define which and how content playlists should be displayed in "shelves" in your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelf separately.
 
 ```
 {
@@ -133,9 +97,55 @@ Define which and how content playlists should be listed on your Showcase. For op
   }, {
     "playlistId": "WXu7kuaW",
     "backgroundColor": "#ff0000"
+	"aspectratio": "9:16",
+	"cols": 6
   }]  
 }
-```  
+
+```    
+
+**content[].aspectratio** (v3.4.0 and later)
+
+Changes the aspect ratio of the poster images in a playlist shelf on the home page. If `aspectratio` is not specified, the default aspect of 16:9 horizontal is used. Possible values are:
+
+- 1:1 (square)
+- 2:1 (horizontal orientation)
+- 2:3 (vertical orientation)
+- 4:3 (horizontal orientation) 
+- 5:3 (horizontal orientation) 
+- 9:16 (vertical orientation) 
+
+**content[].backgroundColor** (optional, v3.3.0 and later)
+
+Set a custom shelf background color.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The custom parameter must be named "showcase.backgroundColor."
+
+**content[].cols** (optional, v3.4.0 and later)
+
+Changes the number of poster images in each content shelf on the home page (desktop browsers only). The default is 4, not recommended to exceed 10.
+
+**content[].enablePreview** (optional, v3.3.0 and later)
+
+Controls whether or not animated preview images are shown in the poster images when a user hovers over the image. It is "true" by default for the Featured and Continue Watching shelves. Images are not animated on mobile browsers.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false."
+
+**content[].enableText** (optional, v3.3.0 and later)
+
+Controls whether or not title and description text overlays appear on the poster images. It is "true" by default. If your poster images contain a lot of text, we recommend setting this to "false."
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableText" and set to either "true" or "false."
+
+**content[].enableTitle** (optional, v3.3.0 and later)
+
+Controls whether or not the shelf title is shown. It is "true" by default.
+
+This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false."
+
+**content[].featured** (optional, v3.3.0 and later)
+
+Controls if the playlist should be used as a large "Featured" shelf on your Showcase home page.
 
 **content[].playlistId** (v3.3.0 and later)
 
@@ -150,49 +160,51 @@ It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. 
 }
 ```  
 
-**content[].featured** (v3.3.0 and later, optional)
+**options.backgroundColor** (optional)
 
-Controls if the playlist should be used as the large "Featured" shelf on your Showcase home page.
+Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
-**content[].enableText** (v3.3.0 and later, optional)
+**options.enableContinueWatching** (v3.0.0 and later, optional)
 
-Controls whether or not title and description text overlays appear on the poster images. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
+Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true." To hide it, set to "false."
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableText" and set to either "true" or "false".
+**options.enableCookieNotice** (optional)
 
-**content[].enablePreview** (v3.3.0 and later, optional)
+Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
 
-Controls whether or not animated preview images are shown in the poster images when a user hovers over the image. It is "true" by default for the Featured and Continue Watching shelves. Images are not animated on mobile browsers.
+**options.enableHeader** (optional)
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false".
+Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true."
 
-**content[].enableTitle** (v3.3.0 and later, optional)
+**options.enableTags** (optional)
 
-Controls whether or not the shelf title is shown. It is "true" by default.
+Controls whether or not content tags are displayed with the description of the video in the watch page. Users can click the tags to display a page of similarly tagged videos in their Showcase. Tags are created and assigned to videos in your JW Dashboard. Default is "false."
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false".
+**options.highlightColor** (optional, v3.4.0 and later)
 
-**content[].backgroundColor** (v3.3.0 and later, optional)
+Controls the color used for certain UI elements such as progress spinner, buttons, etc. The default is light red.
 
-Set a custom shelf background color.
+Specify the color in hexadecimal format. For example, if you want bright yellow, set it to **"highlightColor": "#ffff00"**.
 
-This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.backgroundColor".
+**options.rightRail** (optional, v3.4.0 and later)
 
-**content[].aspectratio**
+Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player. Default is "false."
 
-Change the aspecratio of cards listed in the dashboard. Available options are: 9:16, 2:3, 1:1, 4:3, 5:3, 16:9 and 2:1.   
+[[images/rightrail.png]]
 
-**content[].cols**
-
-Change the rule of how many cards there should be visible in the shelve. This can either be a fixed number or an Object to change the value based on screen size.
-
-When using an Object notation, you should define all sizes like below (this Object is used by default in Showcase):
+To display the right rail, set **"enabled": true**. For example:
 
 ```
-{"xs": 1, "sm": 2, "md": 3, "lg": 4, "xl": 5}
+  "rightRail" : {
+    "enabled": true
+   }
 ```
 
-The number after the size key defines how many cards should be visible when the screen size matches that key.
+If you want the right rail to be populated with related videos from JW Recommendations instead of the video's playlist, see **useRecommendationPlaylist** below.
+
+**options.useRecommendationPlaylist** (optional, v3.4.0 and later)
+
+If the right rail playlist UI is enabled in your view pages (see `options.rightRail` above), controls whether the playlist items are populated from the currently playing video's master playlist (i.e., the playlist ID from JW Platform), or from the JW Recommendations engine. Note that Recommendations requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). Default is "false."
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
