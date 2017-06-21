@@ -82,6 +82,10 @@ Text that will be placed in the footer of the site.
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
+**options.highlightColor** (v3.4.0 and later, optional)
+
+Override the theme's primary color without needing to change CSS (e.g. #ff0000).
+
 **options.enableContinueWatching** (v3.0.0 and later, optional)
 
 Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true". To hide it, set to "false".
@@ -94,11 +98,27 @@ Controls whether or not users see a popup notice about cookie the first time the
 
 Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true".
 
-**assets.banner** (optional, v3.3.0 and later)
+**options.enableTags** (v3.4.0 and later, optional)
+
+Controls whether or not the video tags are shown in the video description. Tags are clickable and will navigate to a tag page which lists all video's containing that tag.  
+
+**options.cast** (v3.4.0 and later, optional)
+
+This option will be reflected directly to jwplayer's cast settings
+
+**options.rightRail.enabled**
+
+Controls whether or not the right rail playlist should be visible. If you enable this option will hide the shelve below the video player.
+
+**options.useRecommendationPlaylist**
+
+Set this option to true if you want to use the recommendations as player playlist.
+
+**assets.banner** (v3.3.0 and later, optional)
 
 Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. /images/logo.png).
 
-**content** (optional, v3.3.0 and later)
+**content** (v3.3.0 and later, optional)
 
 Define which and how content playlists should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. See the available options below to configure each shelf separately.
 
@@ -130,33 +150,49 @@ It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. 
 }
 ```  
 
-**content[].featured** (optional, v3.3.0 and later)
+**content[].featured** (v3.3.0 and later, optional)
 
 Controls if the playlist should be used as the large "Featured" shelf on your Showcase home page.
 
-**content[].enableText** (optional, v3.3.0 and later)
+**content[].enableText** (v3.3.0 and later, optional)
 
 Controls whether or not title and description text overlays appear on the poster images. It is "true" by default. If your thumbnail images contain a lot of text, we recommend setting this to "false".
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableText" and set to either "true" or "false".
 
-**content[].enablePreview** (optional, v3.3.0 and later)
+**content[].enablePreview** (v3.3.0 and later, optional)
 
 Controls whether or not animated preview images are shown in the poster images when a user hovers over the image. It is "true" by default for the Featured and Continue Watching shelves. Images are not animated on mobile browsers.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false".
 
-**content[].enableTitle** (optional, v3.3.0 and later)
+**content[].enableTitle** (v3.3.0 and later, optional)
 
 Controls whether or not the shelf title is shown. It is "true" by default.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false".
 
-**content[].backgroundColor** (optional, v3.3.0 and later)
+**content[].backgroundColor** (v3.3.0 and later, optional)
 
 Set a custom shelf background color.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.backgroundColor".
+
+**content[].aspectratio**
+
+Change the aspecratio of cards listed in the dashboard. Available options are: 9:16, 2:3, 1:1, 4:3, 5:3, 16:9 and 2:1.   
+
+**content[].cols**
+
+Change the rule of how many cards there should be visible in the shelve. This can either be a fixed number or an Object to change the value based on screen size.
+
+When using an Object notation, you should define all sizes like below (this Object is used by default in Showcase):
+
+```
+{"xs": 1, "sm": 2, "md": 3, "lg": 4, "xl": 5}
+```
+
+The number after the size key defines how many cards should be visible when the screen size matches that key.
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
