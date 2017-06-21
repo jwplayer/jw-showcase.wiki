@@ -190,6 +190,8 @@ Specify the color in hexadecimal format. For example, if you want bright yellow,
 
 Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player. Default is "false."
 
+[[images/rightrail.png]]
+
 To display the right rail, set **"enabled": true**. For example:
 
 ```
