@@ -180,7 +180,7 @@ This setting can be overridden by creating a custom parameter in a playlist's me
 
 **content[].aspectratio**
 
-Change the aspecratio of cards listed in the dashboard. Available options are: 9:16, 1:1, 4:3, 5:3, 16:9 and 2:1.   
+Change the aspecratio of cards listed in the dashboard. Available options are: 9:16, 2:3, 1:1, 4:3, 5:3, 16:9 and 2:1.   
 
 **content[].cols**
 
