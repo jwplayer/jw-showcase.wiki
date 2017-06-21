@@ -104,7 +104,7 @@ Use the `content' array to define which and how content playlists should be disp
 
 ```    
 
-**content[].aspectratio** (v3.4.0 and later)
+**content[].aspectratio** (optional, v3.4.0 and later)
 
 Changes the aspect ratio of the poster images in a playlist shelf on the home page. If `aspectratio` is not specified, the default aspect of 16:9 horizontal is used. Possible values are:
 
@@ -164,7 +164,7 @@ It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. 
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
-**options.enableContinueWatching** (v3.0.0 and later, optional)
+**options.enableContinueWatching** (optional, v3.0.0 and later)
 
 Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true." To hide it, set to "false."
 
