@@ -42,4 +42,4 @@ $ grunt build --pwa
 
 ## Copy the Showcase Files to Your Web Server
 
-Make sure you copy all the files and directories, including the `.htaccess` file, from your build's `dist` folder. Mac OS Finder and Windows File Explorer usually treat `.htaccess` as a system file and thus don't show it by default, so you might need to temporarily change your computer's settings to display hidden files.
+Make sure you copy all the files and directories to the root directory of your web server, including the `.htaccess` file, from your build's `dist` folder. Mac OS Finder and Windows File Explorer usually treat `.htaccess` as a system file and thus don't show it by default, so you might need to temporarily change your computer's settings to display hidden files.
