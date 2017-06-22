@@ -96,9 +96,9 @@ Use the `content' array to define which and how content playlists should be disp
     "enableText": false
   }, {
     "playlistId": "WXu7kuaW",
-    "backgroundColor": "#ff0000"
-	"aspectratio": "9:16",
-	"cols": 6
+    "backgroundColor": "#ff0000",
+    "aspectratio": "9:16",
+    "cols": 6
   }]  
 }
 
@@ -123,7 +123,15 @@ This setting can be overridden by creating a custom parameter in a playlist's me
 
 **content[].cols** (optional, v3.4.0 and later)
 
-Changes the number of poster images in each content shelf on the home page (desktop browsers only). The default is 4, not recommended to exceed 10.
+Change the rule of how many cards there should be visible in the shelve. This can either be a fixed number or an Object to change the value based on screen size.
+
+When using an Object notation, you should define all sizes like below (this Object is used by default in Showcase):
+
+```
+{"xs": 1, "sm": 2, "md": 3, "lg": 4, "xl": 5}
+```
+
+The number after the size key defines how many cards should be visible when the screen size matches that key.
 
 **content[].enablePreview** (optional, v3.3.0 and later)
 
