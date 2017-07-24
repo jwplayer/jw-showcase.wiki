@@ -214,6 +214,14 @@ If you want the right rail to be populated with related videos from JW Recommend
 
 If the right rail playlist UI is enabled in your view pages (see `options.rightRail` above), controls whether the playlist items are populated from the currently playing video's master playlist (i.e., the playlist ID from JW Platform), or from the JW Recommendations engine. Note that Recommendations requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). Default is "false."
 
+**options.videoTitlePosition** (optional, v3.5.0 and later)
+
+Choose the the position of the video title. This can either be "below" (default) or "above". When choosing for the "above" position the share buttons will display next to the title for desktop screen size.
+
+**options.displayAds** (optional, v3.5.0 and later)
+
+Configure your DFP ads. For more information about displayAds, visit [[Adding-Display-Ads-To-Your-Showcase]].
+
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
 The eight-character Playlist ID of the Recommendations playlist that you want to use to populate the "Related Videos" shelf in your site. Note that Recommendations requires a JW Player Enterprise license. For more information about Recommendations playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2191721-jw-recommendations).
