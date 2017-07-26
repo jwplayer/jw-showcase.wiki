@@ -216,11 +216,11 @@ If the right rail playlist UI is enabled in your view pages (see `options.rightR
 
 **options.videoTitlePosition** (optional, v3.5.0 and later)
 
-Choose the the position of the video title. This can either be "below" (default) or "above". When choosing for the "above" position the share buttons will display next to the title for desktop screen size.
+Choose the the position of the video title. This can either be "below" the video player (default) or "above" the video player. When choosing  the "above" position the social sharing buttons will display to the right of the title for desktop screen size.
 
 **options.displayAds** (optional, v3.5.0 and later)
 
-Configure your DFP ads. For more information about displayAds, visit [[Adding-Display-Ads-To-Your-Showcase]].
+Enable display ads on yoru site with DoubleClick for Publishers (DFP). For more information about, see [[Adding-Display-Ads-To-Your-Showcase]].
 
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
