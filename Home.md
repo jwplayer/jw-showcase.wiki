@@ -17,6 +17,7 @@ Topics for advanced users:
   * [[Building a Custom JW Showcase Theme]]
   * [[Building a Progressive Web App with Showcase]]
   * [[Adding-Disqus-comments-to-your-JW-Showcase]]
+  * [[Adding-Display-Ads-To-Your-Showcase]]
 * [[Contributing to the Project]]
 * [[Support and Reporting Issues]]
 * [[FAQ]]
