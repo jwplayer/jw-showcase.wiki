@@ -53,7 +53,7 @@ Next, add the following snippet to the `Redirection rules` in the bucket's Prope
     </Condition>
     <Redirect>
       <HostName>yourdomain.com</HostName>
-      <ReplaceKeyPrefixWith>#/</ReplaceKeyPrefixWith>
+      <ReplaceKeyPrefixWith>#!/</ReplaceKeyPrefixWith>
     </Redirect>
   </RoutingRule>
 </RoutingRules>
@@ -70,7 +70,7 @@ By default, JW Showcase assumes the site is in your top-level web document root.
     </Condition>
     <Redirect>
       <HostName>yourdomain.com</HostName>
-      <ReplaceKeyPrefixWith>videos/#/</ReplaceKeyPrefixWith>
+      <ReplaceKeyPrefixWith>videos/#!/</ReplaceKeyPrefixWith>
     </Redirect>
   </RoutingRule>
 </RoutingRules>
