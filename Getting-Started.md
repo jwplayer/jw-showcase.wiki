@@ -34,7 +34,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `player`
 
-    Place the key of your custom created player from the JW Player Dashboard here. Note that this value is the eight-character identifier of the player, not your JW Player license key. To get the player key, in the JW Dashboard go to **Players** &gt; **Tools**. In the **Cloud Hosted Player Libraries** section at the top of the page, select the player you want to use from the **Player Title** drop down. Then, in the **Cloud Player Library URL** field, copy the eight-character value that appears just before `.js`. This value is the Player key.
+    Place the key of your custom created player from the JW Player Dashboard here. Note that this value is the eight-character identifier of the player, not your JW Player license key. To get the player key, in the JW Dashboard go to **Publish** &gt; **Tools**. In the **Cloud Hosted Player Libraries** section at the top of the page, select the player you want to use from the **Player Title** drop down. Then, in the **Cloud Player Library URL** field, copy the eight-character value that appears just before `.js`. This value is the Player key.
 
  - `theme`
 
@@ -64,7 +64,7 @@ Choose between the available themes `light`, `dark` or `blue`.
 
 **player**
 
-Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com/#/players).
+Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com).
 
 **siteName**
 
