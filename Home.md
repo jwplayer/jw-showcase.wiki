@@ -18,6 +18,7 @@ Topics for advanced users:
   * [[Building a Progressive Web App with Showcase]]
   * [[Adding-Disqus-comments-to-your-JW-Showcase]]
   * [[Adding-Display-Ads-To-Your-Showcase]]
+* [[User-Authentication-Using-Firebase]]
 * [[Contributing to the Project]]
 * [[Support and Reporting Issues]]
 * [[FAQ]]
