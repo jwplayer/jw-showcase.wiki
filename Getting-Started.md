@@ -222,6 +222,16 @@ Choose the the position of the video title. This can either be "below" the video
 
 Enable display ads on your site with DoubleClick for Publishers (DFP). For more information about, see [[Adding-Display-Ads-To-Your-Showcase]].
 
+**options.enableAddToHome** (optional, v3.6.0 and later)
+
+Enable showing the add-to-homescreen dialog. Note, the dialog will normally only be shown once.
+
+**options.enableInVideoSearch** (optional, v3.6.0 and later)
+
+Enable displaying alternative search results which displays all search matches in a timeline.
+
+[[images/invideosearch.png]]
+
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
 The eight-character Playlist ID of the Recommendations playlist that you want to use to populate the "Related Videos" shelf in your site. Note that Recommendations requires a JW Player Enterprise license. For more information about Recommendations playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2191721-jw-recommendations).

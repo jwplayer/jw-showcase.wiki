@@ -2,7 +2,7 @@ This page will help you get started with DoubleClick for Publishers (DFP) displa
 
 # Positions / Slots
 
-Showcase has three predefined ad positions which you can use to insert DFP ads into your video watch pages. It's currently not possible to change or move these positions, but we have intentions to add more in the future.
+Showcase has four predefined ad positions which you can use to insert DFP ads into your video watch pages. It's currently not possible to change or move these positions, but we have intentions to add more in the future.
 
 ### Above the video player
 
@@ -20,6 +20,12 @@ Showcase has three predefined ad positions which you can use to insert DFP ads i
 
 - Slot identifier: "rail"
 - Shown on: desktop
+- Ad sizes: medium rectangle (300x250)
+
+### Below Right Rail
+
+- Slot identifier: "below-rail"
+- Shown on: mobile
 - Ad sizes: medium rectangle (300x250)
 
 # Configuration
@@ -43,7 +49,8 @@ Here is an example:
       "slots": {
         "above-video": "/123456789/ad-path1",
         "below-video": "/123456789/ad-path2",
-        "rail-video": "/123456789/ad-path3"
+        "rail":        "/123456789/ad-path3",
+        "below-rail":  "/123456789/ad-path4"
       }
     }
   }
