@@ -62,25 +62,37 @@ These are the available configuration parameters for the JW Showcase application
 
 Choose between the available themes `light`, `dark` or `blue`.
 
+---
+
 **player**
 
 Player key of your custom created player in the [JW Player dashboard](https://dashboard.jwplayer.com).
+
+---
 
 **siteName**
 
 Title of your website. JW Showcase will automatically update the `<title>` tag of your site to this value when the site loads.
 
+---
+
 **description**
 
 Short description of your website. JW Showcase will automatically update the `<meta name='description'>` tag in your site to this value, which can help to improve your site's search engine performance.
+
+---
 
 **footerText** (optional)
 
 Text that will be placed in the footer of the site.
 
+---
+
 **assets.banner** (optional, v3.3.0 and later)
 
 Location of a JPG, PNG or GIF image to be used as the logo in the header (e.g. **/images/logo.png**).
+
+---
 
 **content**
 
@@ -104,6 +116,8 @@ Use the `content' array to define which and how content playlists should be disp
 
 ```    
 
+---
+
 **content[].aspectratio** (optional, v3.4.0 and later)
 
 Changes the aspect ratio of the poster images in a playlist shelf on the home page. If `aspectratio` is not specified, the default aspect of 16:9 horizontal is used. Possible values are:
@@ -115,11 +129,15 @@ Changes the aspect ratio of the poster images in a playlist shelf on the home pa
 - 5:3 (horizontal orientation) 
 - 9:16 (vertical orientation) 
 
+---
+
 **content[].backgroundColor** (optional, v3.3.0 and later)
 
 Set a custom shelf background color.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The custom parameter must be named "showcase.backgroundColor."
+
+---
 
 **content[].cols** (optional, v3.4.0 and later)
 
@@ -133,11 +151,15 @@ When using an Object notation, you should define all sizes like below (this Obje
 
 The number after the size key defines how many cards should be visible when the screen size matches that key.
 
+---
+
 **content[].enablePreview** (optional, v3.3.0 and later)
 
 Controls whether or not animated preview images are shown in the poster images when a user hovers over the image. It is "true" by default for the Featured and Continue Watching shelves. Images are not animated on mobile browsers.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enablePreview" and set to either "true" or "false."
+
+---
 
 **content[].enableText** (optional, v3.3.0 and later)
 
@@ -145,15 +167,21 @@ Controls whether or not title and description text overlays appear on the poster
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableText" and set to either "true" or "false."
 
+---
+
 **content[].enableTitle** (optional, v3.3.0 and later)
 
 Controls whether or not the shelf title is shown. It is "true" by default.
 
 This setting can be overridden by creating a custom parameter in a playlist's metadata in the JW Dashboard. The parameter must be named "showcase.enableTitle" and set to either "true" or "false."
 
+---
+
 **content[].featured** (optional, v3.3.0 and later)
 
 Controls if the playlist should be used as a large "Featured" shelf on your Showcase home page.
+
+---
 
 **content[].playlistId** (v3.3.0 and later)
 
@@ -166,33 +194,47 @@ It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. 
   "playlistId": "continue-watching",
   "enableText": false
 }
-```  
+```
+
+---
 
 **options.backgroundColor** (optional)
 
 Override the theme's background color without needing to change CSS (e.g. #ff0000).
 
+---
+
 **options.enableContinueWatching** (optional, v3.0.0 and later)
 
 Controls whether or not users see the "Continue Watching" shelf in the app and top-level menu. To display Continue Watching, set to "true." To hide it, set to "false."
+
+---
 
 **options.enableCookieNotice** (optional)
 
 Controls whether or not users see a pop-up notice about cookie the first time they visit the site. It is "false" by default. 
 
+---
+
 **options.enableHeader** (optional)
 
 Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. The default is "true."
 
+---
+
 **options.enableTags** (optional)
 
 Controls whether or not content tags are displayed with the description of the video in the watch page. Users can click the tags to display a page of similarly tagged videos in their Showcase. Tags are created and assigned to videos in your JW Dashboard. The default is "false."
+
+---
 
 **options.highlightColor** (optional, v3.4.0 and later)
 
 Controls the color used for certain UI elements such as progress spinner, buttons, etc. The default is light red.
 
 Specify the color in hexadecimal format. For example, if you want bright yellow, set it to **"highlightColor": "#ffff00"**.
+
+---
 
 **options.rightRail** (optional, v3.4.0 and later)
 
@@ -210,21 +252,31 @@ To disable the right rail, set **"enabled": false**. For example:
 
 If you want the right rail to be populated with related videos from JW Recommendations instead of the video's playlist, see **useRecommendationPlaylist** below.
 
+---
+
 **options.useRecommendationPlaylist** (optional, v3.4.0 and later)
 
 If the right rail playlist UI is enabled in your view pages (see `options.rightRail` above), controls whether the playlist items are populated from the currently playing video's master playlist (i.e., the playlist ID from JW Platform), or from the JW Recommendations engine. Note that Recommendations requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). Default is "false."
+
+---
 
 **options.videoTitlePosition** (optional, v3.5.0 and later)
 
 Choose the position of the video title. This can either be "below" the video player (default) or "above" the video player. When choosing the "above" position the social sharing buttons will display to the right of the title for desktop screen size.
 
+---
+
 **options.displayAds** (optional, v3.5.0 and later)
 
 Enable display ads on your site with DoubleClick for Publishers (DFP). For more information about, see [[Adding-Display-Ads-To-Your-Showcase]].
 
+---
+
 **options.enableAddToHome** (optional, v3.6.0 and later)
 
 Enable showing the add-to-homescreen dialog. Note, the dialog will normally only be shown once.
+
+---
 
 **options.enableInVideoSearch** (optional, v3.6.0 and later)
 
@@ -232,13 +284,17 @@ Enable displaying alternative search results which display all search matches in
 
 [[images/invideosearch.png]]
 
+---
+
 **recommendationsPlaylist** (optional, v3.0.0 and later)
 
 The eight-character Playlist ID of the Recommendations playlist that you want to use to populate the "Related Videos" shelf in your site. Note that Recommendations requires a JW Player Enterprise license. For more information about Recommendations playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2191721-jw-recommendations).
 
+---
+
 **searchPlaylist** (optional, v3.0.0 and later)
 
-The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds). 
+The eight-character Playlist ID of the Search playlist that you want to use to enable search on your site. Note that Search requires a JW Player Enterprise license. For more information about Search playlists, see [this JW Player Support article](https://support.jwplayer.com/customer/portal/articles/2383600-building-managing-data-driven-feeds).
 
 ## Step 4: Copy the Showcase Files to Your Web Server
 
