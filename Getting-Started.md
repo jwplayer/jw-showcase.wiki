@@ -19,16 +19,16 @@ For instructions on creating players and playlists, see the "Getting Started" Su
 Go to the [releases](https://github.com/jwplayer/jw-showcase/releases) page and download the latest precompiled release file (precompiled-static-app.zip).
 
 ## Step 2: Extract the Release Archive
-​
+
 Extract the `precompiled-static-app.zip` file with Archiver (OS X), WinRAR (Windows) or command `unzip precompiled-static-app.zip -d jw-showcase` (Linux). The directory which contains `index.html` is the webroot of the JW Showcase application.
-​
+
 ## Step 3: Configure the Application
 
 If you have advanced customization requirements (for example, integrating your main web site's navigation menus), you should follow the instructions in [[Building-from-the-Source-Code]].
 
 By default, JW Showcase assumes the site is in your top-level web document root (`/`). If you want to use a subdirectory (for example, /video/), edit the `index.html` file and replace the slash in &lt;base href="/"&gt; with your subdirectory (for example, "/video/").
 
-In the JW Showcase root directory you will find the main configuration file, `config.json`. This file contains multiple parameters such as the name, description and video playlists of your site.
+In the JW Showcase root directory, you will find the main configuration file, `config.json`. This file contains multiple parameters such as the name, description and video playlists of your site.
 
 The JW Showcase application requires you to fill in the following parameters in the `config.json` file:
 
@@ -50,7 +50,7 @@ The JW Showcase application requires you to fill in the following parameters in 
 
  - `content`
 
-   Define which and how playlist's should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. 
+   Define which and how playlists should be listed on your Showcase. For optimal performance and user experience, we recommend a maximum of 10 playlists. 
 
 For more about the parameters, see **Configuration Parameters** below.
 
@@ -80,7 +80,7 @@ Text that will be placed in the footer of the site.
 
 **assets.banner** (optional, v3.3.0 and later)
 
-Location of an JPG, PNG or GIF image to be used as logo in the header (e.g. **/images/logo.png**).
+Location of a JPG, PNG or GIF image to be used as the logo in the header (e.g. **/images/logo.png**).
 
 **content**
 
@@ -159,7 +159,7 @@ Controls if the playlist should be used as a large "Featured" shelf on your Show
 
 The eight-character Playlists IDs from the JW Player dashboard. These IDs populate the video "shelves" in your site. 
 
-It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. With this you can change the position and look of these shelves. Example:
+It is also possible to use 'continue-watching' or 'saved-videos' as playlistId. With this, you can change the position and look of these shelves. Example:
 
 ```
 {
@@ -178,15 +178,15 @@ Controls whether or not users see the "Continue Watching" shelf in the app and t
 
 **options.enableCookieNotice** (optional)
 
-Controls whether or not users see a popup notice about cookie the first time they visit the site. It is "false" by default. 
+Controls whether or not users see a pop-up notice about cookie the first time they visit the site. It is "false" by default. 
 
 **options.enableHeader** (optional)
 
-Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. Default is "true."
+Controls whether or not the site header (banner image, hamburger menu, search box, etc.) is shown. This option is useful if you are embedding Showcase within another web page that has its own header. The default is "true."
 
 **options.enableTags** (optional)
 
-Controls whether or not content tags are displayed with the description of the video in the watch page. Users can click the tags to display a page of similarly tagged videos in their Showcase. Tags are created and assigned to videos in your JW Dashboard. Default is "false."
+Controls whether or not content tags are displayed with the description of the video in the watch page. Users can click the tags to display a page of similarly tagged videos in their Showcase. Tags are created and assigned to videos in your JW Dashboard. The default is "false."
 
 **options.highlightColor** (optional, v3.4.0 and later)
 
@@ -196,15 +196,15 @@ Specify the color in hexadecimal format. For example, if you want bright yellow,
 
 **options.rightRail** (optional, v3.4.0 and later)
 
-Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player. Default is "false."
+Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player. The default is "true."
 
 [[images/rightrail.png]]
 
-To display the right rail, set **"enabled": true**. For example:
+To disable the right rail, set **"enabled": false**. For example:
 
 ```
   "rightRail" : {
-    "enabled": true
+    "enabled": false
    }
 ```
 
@@ -216,7 +216,7 @@ If the right rail playlist UI is enabled in your view pages (see `options.rightR
 
 **options.videoTitlePosition** (optional, v3.5.0 and later)
 
-Choose the the position of the video title. This can either be "below" the video player (default) or "above" the video player. When choosing the "above" position the social sharing buttons will display to the right of the title for desktop screen size.
+Choose the position of the video title. This can either be "below" the video player (default) or "above" the video player. When choosing the "above" position the social sharing buttons will display to the right of the title for desktop screen size.
 
 **options.displayAds** (optional, v3.5.0 and later)
 
@@ -228,7 +228,7 @@ Enable showing the add-to-homescreen dialog. Note, the dialog will normally only
 
 **options.enableInVideoSearch** (optional, v3.6.0 and later)
 
-Enable displaying alternative search results which displays all search matches in a timeline.
+Enable displaying alternative search results which display all search matches in a timeline.
 
 [[images/invideosearch.png]]
 
