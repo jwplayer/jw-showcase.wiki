@@ -238,11 +238,11 @@ Specify the color in hexadecimal format. For example, if you want bright yellow,
 
 **options.rightRail** (optional, v3.4.0 and later)
 
-Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player. The default is "true."
+Controls whether or not the current video's playlist items are displayed to the right of the video player as opposed to in a content "shelf" beneath the player.
 
 [[images/rightrail.png]]
 
-To disable the right rail, set **"enabled": false**. For example:
+The right rail is enabled by default. To disable it, set **"enabled": false**. For example:
 
 ```
   "rightRail" : {
