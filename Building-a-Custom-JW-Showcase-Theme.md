@@ -4,16 +4,10 @@ A theme defines all colors used in Showcase.
 
 ## Preparations
 
-Open `app/scss/main.scss` in a text editor and uncomment the `@import 'theme/customTheme';` rule. It should look like 
+Open `app/styles/main.scss` in a text editor and uncomment the `@import 'theme/customTheme';` rule. It should look like 
 this:
 
 ```
-
-//
-// Import Base
-// --------------------------------
-@import '../../bower_components/jw-showcase-lib/scss/main';
-
 //
 // Custom theme
 // --------------------------------
@@ -25,16 +19,16 @@ this:
 @import 'components/addtohome';
 ```
 
-Now open `app/scss/theme/customTheme.scss` and choose a theme name to your liking. Open `app/config.json`
+Now open `app/styles/theme/customTheme.scss` and choose a theme name to your liking. Open `app/config.json`
 and use the same theme name in the theme setting. For example, when using `jwplayer` as theme name your files should 
 look like this:
 
-*app/scss/theme/customTheme.scss*
+*app/styles/theme/customTheme.scss*
 ```
 .#{theme-name('jwplayer')} {
 
     // import theme mixin
-    @import '../../../bower_components/jw-showcase-lib/scss/mixins/theme';
+    @import '../mixins/theme';
 
     // overwrite any variable defined in theme mixin
 
@@ -81,7 +75,7 @@ accordingly.
 .#{theme-name('jwplayer')} {
 
     // import theme mixin
-    @import '../../../bower_components/jw-showcase-lib/scss/mixins/theme';
+    @import '../mixins/theme';
 
     $primary-color: yellow;
 
