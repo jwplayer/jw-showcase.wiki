@@ -31,11 +31,7 @@ Show the title, description and duration of a item.
 
 ## Custom HTML
 
-Any template can be overruled by creating a file in the `app/views` folder using the name directory structure.
-
-For example, if you want to customize the header, create the file `app/views/core/header.html` (or copy the original header from `bower_components/jw-showcase-lib/views/core/header.html`).
-
-When running `grunt serve` or `grunt build` these custom templates will be used.
+Any template can be edited in the `app/views` folder.
 
 ## Custom Header SCSS
 
