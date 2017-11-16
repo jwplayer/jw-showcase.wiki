@@ -1,39 +1,19 @@
 Building from source is not required to create a JW Showcase site and should only be done by advanced users. Most users should download the latest [precompiled release](https://github.com/jwplayer/jw-showcase/releases).
 
-## Important note about Bower linking jw-showcase-lib 
-
-The core Showcase code is contained in a library called `jw-showcase-lib`. This code is imported automatically from Github into your jw-showcase project as a Bower dependency. 
-
-However, if you want to make significant changes to the source code of your Showcase app, we recommended that you clone the `jw-showcase-lib` repository and then `bower link` the repository locally. This will ensure that you can track your `jw-showcase-lib` changes in Git, and that they aren't overwritten if you run `bower update`.
-
-Here are the are the steps (assuming you are working in the `jw-showcase` directory):
-
-```
-$ cd ..
-$ git clone https://github.com/jwplayer/jw-showcase-lib.git
-$ cd jw-showcase-lib
-$ bower link
-$ cd ../jw-showcase
-$ bower link jw-showcase-lib
-```
-
-All changes are now made to the linked `jw-showcase-lib` directory and not overwritten if you run `bower update` or `git pull` in your main `jw-showcase` project.
-
 ## Install Required Tools
 
 Clone the JW Showcase source code:
 
 `git clone https://github.com/jwplayer/jw-showcase.git`
 
-Make sure you have [Node, NPM](https://nodejs.org) and [Compass](http://compass-style.org/) installed on your machine, then install Grunt and Bower globally using NPM.
+Make sure you have [Node, NPM](https://nodejs.org) and [Compass](http://compass-style.org/) installed on your machine, then install Grunt globally using NPM.
 
 ```
 $ gem install compass
 $ npm i grunt-cli -g
-$ npm i bower -g
 ```
 
-Install NPM and Bower dependencies:
+Install NPM dependencies:
 
 ```
 $ cd /path/to/showcase-source/
@@ -58,8 +38,7 @@ You can test your site in a local environment using Grunt. To start the Grunt li
 
 ### Automated Testing
 
-To run Protractor tests locally make sure you have an running selenium standalone server on port 4444. Then execute
-the following command to start testing.
+To run Protractor tests locally make sure you have an running selenium standalone server on port 4444. Then execute the following command to start testing.
 
 ```
 $ grunt test:protractor:local
