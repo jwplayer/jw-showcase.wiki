@@ -9,7 +9,7 @@
 
 ## HTML
 
-The Disqus widget can be placed on the position of your liking, but I wouldn't recommend placing it above the video player. Open the following file `bower_components/jw-showcase-lib/views/video/video.html` in your editor.
+The Disqus widget can be placed on the position of your liking, but I wouldn't recommend placing it above the video player. Open the following file `app/views/video/video.html` in your editor.
 
 Place the following HTML where you want the widget to appear.
 
@@ -68,7 +68,7 @@ or the text will be barely visible.
 
 Now comes the difficult part, telling the application to render the widget.
 
-Open `bower_components/jw-showcase-lib/js/video/controllers/video.controller.js` in your editor and scroll to the bottom
+Open `app/scripts/video/controllers/video.controller.js` in your editor and scroll to the bottom
 of the file.
 
 Just before the closing `}());` add the following snippet:
