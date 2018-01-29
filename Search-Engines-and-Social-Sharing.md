@@ -52,7 +52,7 @@ Your index.html will look like this:
 
 ## Single Page App Pre-Rendering
 
-We also recommend implementing a service like [prerender.io](https://prerender.io/) in order to help optimize your Showcase site for search engines.
+We also recommend implementing a service like [prerender.io](https://prerender.io/) in order to help optimize your Showcase site for search engines. Their documentation can be found [here](https://prerender.io/documentation).
 
 ## Icons
 
