@@ -50,6 +50,10 @@ Your index.html will look like this:
 <meta property="og:description" content="My custom description">
 ```
 
+## Single Page App Pre-Rendering
+
+We also recommend implementing a service like [prerender.io](https://prerender.io/) in order to help optimize your Showcase site for search engines.
+
 ## Icons
 
 By default Showcase includes icons in various sizes. To use custom icons replace these icons by your own icons in the corresponding size.
